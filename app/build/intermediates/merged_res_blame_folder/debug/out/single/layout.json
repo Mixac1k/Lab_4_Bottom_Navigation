@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-mergeDebugResources-47:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-main-50:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-mergeDebugResources-47:\\layout\\fragment_notifications.xml",
+        "source": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-main-50:\\layout\\fragment_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-mergeDebugResources-47:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-main-50:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-mergeDebugResources-47:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\misha\\.gradle\\daemon\\8.2\\com.example.bottomnavigationviewsactivity.app-main-50:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.bottomnavigationviewsactivity.app-mergeDebugResources-47:/layout/fragment_favorites.xml",
+        "source": "com.example.bottomnavigationviewsactivity.app-main-50:/layout/fragment_favorites.xml"
+    }
+]
